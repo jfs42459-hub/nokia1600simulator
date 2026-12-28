@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'id.simulator.nokia1600'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'id.simulator.nokia1600'
+        minSdk 23
+        targetSdk 29
+        versionCode 1
+        versionName '1.0'
+    }
+}
